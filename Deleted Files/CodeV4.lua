@@ -18,7 +18,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(20)
+task.wait(10)
 
 pcall(function()
         
@@ -38,6 +38,6 @@ end)
 task.wait(3)
 
 
-SCRIPT_KEY="790bc885-3588-4f60-a303-2ed4aeebb3de" 
-loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/27704cc5af934d43acfc7b3d5adea87d4e97dcf80d4cba271852c74a24818ffc/download"))()
+SCRIPT_KEY="ef4c7193-37a4-449c-8f8e-5b9754373826"
+loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/0355539706f4e3fddb5e0808630d7e69e03db36304ae529de3cbfef46f0c4f52/download"))()
 
