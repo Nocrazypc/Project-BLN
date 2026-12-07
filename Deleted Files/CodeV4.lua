@@ -18,7 +18,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(15)
+task.wait(60)
 
 pcall(function()
         
