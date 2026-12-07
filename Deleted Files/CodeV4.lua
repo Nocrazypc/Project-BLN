@@ -1,8 +1,12 @@
+
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
+
 if game.PlaceId ~= 920587237 then
     return
 end
 
-task.wait(60)
 -------------- Stats GUIs ---------------
 local StatsGuis = loadstring(game:HttpGet("https://raw.githubusercontent.com/Nocrazypc/Project-BLN/refs/heads/main/Stats.lua"))()
 StatsGuis:UpdateText("NameFrame")
