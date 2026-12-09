@@ -52,5 +52,6 @@ loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/03555397
 --getgenv().ClientId = "988629"
 --loadstring(game:HttpGet("https://api.msp-service.cc/adopt-me/duskshine"))()
 
+loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
 
---loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
+
