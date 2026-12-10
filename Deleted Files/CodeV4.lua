@@ -49,8 +49,8 @@ task.wait(3)
 SCRIPT_KEY="ef4c7193-37a4-449c-8f8e-5b9754373826"
 loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/0355539706f4e3fddb5e0808630d7e69e03db36304ae529de3cbfef46f0c4f52/download"))() --]]
 
---getgenv().ClientId = "988629"
---loadstring(game:HttpGet("https://api.msp-service.cc/adopt-me/duskshine"))()
+script_key="PhUMLynnTtcIgrkisjOeVSKCwInXrkDo";
+loadstring(game:HttpGet("https://ragesploit.com/loader.lua"))()
 
 --loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
 
