@@ -26,7 +26,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(20)
+task.wait(30)
 
 pcall(function()
         
@@ -43,7 +43,7 @@ game:GetService("Workspace").Interiors.DescendantAdded:Connect(function(v)
 end)
 end) 
 
-task.wait(3)
+task.wait(30)
 
 --[[
 SCRIPT_KEY="ef4c7193-37a4-449c-8f8e-5b9754373826"
