@@ -50,6 +50,7 @@ SCRIPT_KEY="ef4c7193-37a4-449c-8f8e-5b9754373826"
 loadstring(game:HttpGet("https://api.jnkie.com/api/v1/luascripts/public/0355539706f4e3fddb5e0808630d7e69e03db36304ae529de3cbfef46f0c4f52/download"))() --]]
 
 
-loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
+--loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
 
+loadstring(game:HttpGet("https://raw.githubusercontent.com/JaxRol/ZeroPoint/refs/heads/main/KeySystem"))()
 
