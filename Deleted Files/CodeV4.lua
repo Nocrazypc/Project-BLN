@@ -46,10 +46,10 @@ end)
 task.wait(20)
 
 
---loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
+loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
 
 
-loadstring(game:HttpGet("https://private.duskandshine.com/raw/loader"))() --beta
+--loadstring(game:HttpGet("https://private.duskandshine.com/raw/loader"))() --beta
 
 
 ---loadstring(game:HttpGet("https://raw.githubusercontent.com/JaxRol/ZeroPoint/refs/heads/main/KeySystem"))()
