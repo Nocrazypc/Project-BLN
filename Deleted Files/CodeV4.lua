@@ -9,7 +9,7 @@ if not game:IsLoaded() then
     game.Loaded:Wait()
 end
 
-task.wait(25)
+task.wait(10)
 
 -------------- Stats GUIs ---------------
 local StatsGuis = loadstring(game:HttpGet("https://raw.githubusercontent.com/Nocrazypc/Project-BLN/refs/heads/main/Stats.lua"))()
@@ -27,7 +27,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(5)
+task.wait(10)
 
 pcall(function()
         
@@ -44,7 +44,7 @@ game:GetService("Workspace").Interiors.DescendantAdded:Connect(function(v)
 end)
 end)
 
-task.wait(30)
+task.wait(40)
 
 
 loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
