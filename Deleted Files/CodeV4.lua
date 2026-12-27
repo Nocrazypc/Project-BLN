@@ -5,6 +5,10 @@ if game.PlaceId ~= 920587237 then
     return
 end
 
+if not game:IsLoaded() then
+    game.Loaded:Wait()
+end
+
 task.wait(25)
 
 -------------- Stats GUIs ---------------
