@@ -22,7 +22,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(10)
+task.wait(30)
 
 pcall(function()
         
@@ -39,7 +39,7 @@ game:GetService("Workspace").Interiors.DescendantAdded:Connect(function(v)
 end)
 end)
 
-task.wait(50)
+task.wait(30)
 
 
 loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
