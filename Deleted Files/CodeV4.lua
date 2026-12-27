@@ -5,6 +5,7 @@ if game.PlaceId ~= 920587237 then
     return
 end
 
+task.wait(25)
 
 -------------- Stats GUIs ---------------
 local StatsGuis = loadstring(game:HttpGet("https://raw.githubusercontent.com/Nocrazypc/Project-BLN/refs/heads/main/Stats.lua"))()
@@ -22,7 +23,7 @@ StatsGuis:UpdateText("NameFrame")
         end)
 
 
-task.wait(30)
+task.wait(5)
 
 pcall(function()
         
