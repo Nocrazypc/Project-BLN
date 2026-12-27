@@ -39,7 +39,7 @@ game:GetService("Workspace").Interiors.DescendantAdded:Connect(function(v)
 end)
 end)
 
-task.wait(60)
+task.wait(50)
 
 
 loadstring(game:HttpGet("https://duskandshine.com/raw/loader"))()
